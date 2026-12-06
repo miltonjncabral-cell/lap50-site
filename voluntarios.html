@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Voluntários LAP50 2027 · Junta-te à equipa</title>
+<meta name="description" content="Inscreve-te como voluntário no LAP50 Ultra Trail by Rotary Famalicão, domingo 23 de maio de 2027, no Parque da Devesa.">
+<meta name="theme-color" content="#6D0F2E">
+<meta property="og:title" content="Voluntários LAP50 2027 · Junta-te à equipa">
+<meta property="og:description" content="Sem voluntários não há trail. Inscreve-te e vive o LAP50 do outro lado da fita.">
+<meta property="og:image" content="https://lap50.pt/img/og-lap50.jpg">
+<link rel="icon" href="img/logo-lap50-rotary.png">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/form.css">
+</head>
+<body class="vol">
+
+<header class="top">
+  <div class="wrap top__in">
+    <a class="brand" href="/" aria-label="LAP50 — início">
+      <img class="brand__logo" src="img/logo-lap50-rotary.png" alt="Trail LAP50 Rotary Famalicão" width="56" height="54">
+      <span class="brand__txt">Voluntários<small>LAP50 · 23 maio 2027</small></span>
+    </a>
+  </div>
+</header>
+
+<main>
+<section class="vhero">
+  <div class="wrap">
+    <p class="chip chip--sun">Voluntários 2027</p>
+    <h1>Sem voluntários<br><span>não há trail.</span></h1>
+    <p class="vhero__lead">Abastecimentos, cruzamentos, secretariado, meta, limpeza de trilhos… Há lugar para toda a gente. Recebes t-shirt de voluntário, refeição e seguro, e vives o LAP50 do outro lado da fita.</p>
+  </div>
+  <svg class="wave wave--cream" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0,40 C180,90 360,0 540,30 C720,60 900,95 1080,55 C1260,15 1350,30 1440,45 L1440,90 L0,90 Z"/></svg>
+</section>
+
+<section class="sec sec--cream vform-sec">
+  <div class="wrap wrap--narrow">
+    <form class="vform" name="voluntarios-2027" method="POST" action="/voluntarios-obrigado.html" data-netlify="true" netlify-honeypot="empresa" novalidate>
+      <input type="hidden" name="form-name" value="voluntarios-2027">
+      <p class="hp" aria-hidden="true"><label>Não preencher: <input name="empresa" tabindex="-1" autocomplete="off"></label></p>
+
+      <fieldset>
+        <legend><span class="step">1</span>Quem és</legend>
+        <div class="field">
+          <label for="nome">Nome completo <b>*</b></label>
+          <input id="nome" name="nome" type="text" autocomplete="name" required minlength="5">
+          <small class="hint">Tal como no Cartão de Cidadão (é usado no seguro).</small>
+        </div>
+        <div class="row">
+          <div class="field">
+            <label for="nascimento">Data de nascimento <b>*</b></label>
+            <input id="nascimento" name="data_nascimento" type="date" required min="1930-01-01" max="2015-12-31">
+          </div>
+          <div class="field">
+            <label for="genero">Género <b>*</b></label>
+            <select id="genero" name="genero" required>
+              <option value="">Escolhe…</option>
+              <option>Feminino</option><option>Masculino</option><option>Outro</option><option>Prefiro não dizer</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="cc">N.º do Cartão de Cidadão <b>*</b></label>
+          <input id="cc" name="cartao_cidadao" type="text" inputmode="text" autocomplete="off" required placeholder="ex.: 12345678 9 ZZ1" pattern="^\s*\d{6,8}(\s*\d)?(\s*[A-Za-z]{2}\s*\d)?\s*$">
+          <small class="hint">Só para o seguro de acidentes pessoais dos voluntários.</small>
+        </div>
+        <div class="minor" id="minor" hidden>
+          <p><b>Tens menos de 18 anos no dia da prova.</b> Para seres voluntário precisas da autorização do teu encarregado de educação. Entramos em contacto para tratar disso.</p>
+          <label class="check"><input type="checkbox" name="menor_autorizacao" value="Sim, o encarregado de educação sabe e autoriza" id="minorChk"> O meu encarregado de educação sabe e autoriza a minha inscrição.</label>
+          <div class="field">
+            <label for="ee">Nome e telemóvel do encarregado de educação</label>
+            <input id="ee" name="encarregado_educacao" type="text">
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend><span class="step">2</span>Contactos</legend>
+        <div class="row">
+          <div class="field">
+            <label for="email">Email <b>*</b></label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="tel">Telemóvel <b>*</b></label>
+            <input id="tel" name="telemovel" type="tel" autocomplete="tel" inputmode="tel" required placeholder="9xx xxx xxx" pattern="^\s*(\+?\d[\d\s]{8,15})\s*$">
+          </div>
+        </div>
+        <div class="field">
+          <label for="localidade">Localidade</label>
+          <input id="localidade" name="localidade" type="text" autocomplete="address-level2">
+        </div>
+        <div class="field">
+          <label for="grupo">Vens com algum grupo? <span class="opt">(opcional)</span></label>
+          <input id="grupo" name="grupo" type="text" placeholder="Clube, escuteiros, escola, empresa, amigos…">
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend><span class="step">3</span>Disponibilidade <b>*</b></legend>
+        <p class="hint">Escolhe todos os momentos em que podes ajudar. Os horários são indicativos.</p>
+        <div class="checks" id="dispo">
+          <label class="check"><input type="checkbox" name="disponibilidade" value="Limpeza e marcação de trilhos (abril/maio, fins de semana)"> <span><b>Limpeza e marcação de trilhos</b><small>abril e maio, fins de semana</small></span></label>
+          <label class="check"><input type="checkbox" name="disponibilidade" value="Secretariado e entrega de dorsais (véspera)"> <span><b>Secretariado e dorsais</b><small>sábado, 22 de maio</small></span></label>
+          <label class="check"><input type="checkbox" name="disponibilidade" value="Montagem da zona de partida e meta (véspera)"> <span><b>Montagem da partida/meta</b><small>sábado, 22 de maio</small></span></label>
+          <label class="check"><input type="checkbox" name="disponibilidade" value="Domingo 23/05 manhã (~06h30-13h00)"> <span><b>Dia da prova · manhã</b><small>domingo, ~06h30 às 13h00</small></span></label>
+          <label class="check"><input type="checkbox" name="disponibilidade" value="Domingo 23/05 tarde (~13h00-19h00)"> <span><b>Dia da prova · tarde</b><small>domingo, ~13h00 às 19h00</small></span></label>
+          <label class="check"><input type="checkbox" name="disponibilidade" value="Desmontagem e recolha de sinalização (24/05)"> <span><b>Desmontagem e recolha de fitas</b><small>domingo ao fim do dia / segunda, 24 de maio</small></span></label>
+        </div>
+        <p class="err" id="dispoErr" hidden>Escolhe pelo menos um momento.</p>
+        <div class="field">
+          <label for="funcao">Onde gostavas mais de ajudar? <span class="opt">(opcional)</span></label>
+          <select id="funcao" name="funcao_preferida">
+            <option value="">Onde fizer falta</option>
+            <option>Abastecimentos</option><option>Cruzamentos e sinalização no percurso</option><option>Secretariado</option><option>Zona de meta e entrega de medalhas</option><option>Trail Kids</option><option>Fotografia / redes sociais</option><option>Apoio logístico (transporte, carrinha)</option>
+          </select>
+        </div>
+        <label class="check"><input type="checkbox" name="viatura_propria" value="Sim"> Tenho viatura própria e posso deslocar-me para um posto no percurso.</label>
+      </fieldset>
+
+      <fieldset>
+        <legend><span class="step">4</span>T-shirt e refeição</legend>
+        <div class="field">
+          <span class="label">Tamanho da t-shirt de voluntário <b>*</b></span>
+          <div class="sizes" role="radiogroup" aria-label="Tamanho da t-shirt">
+            <label><input type="radio" name="tamanho_tshirt" value="XS" required><span>XS</span></label>
+            <label><input type="radio" name="tamanho_tshirt" value="S"><span>S</span></label>
+            <label><input type="radio" name="tamanho_tshirt" value="M"><span>M</span></label>
+            <label><input type="radio" name="tamanho_tshirt" value="L"><span>L</span></label>
+            <label><input type="radio" name="tamanho_tshirt" value="XL"><span>XL</span></label>
+            <label><input type="radio" name="tamanho_tshirt" value="XXL"><span>XXL</span></label>
+            <label><input type="radio" name="tamanho_tshirt" value="3XL"><span>3XL</span></label>
+          </div>
+        </div>
+        <div class="field">
+          <span class="label">Restrições alimentares <b>*</b></span>
+          <div class="checks checks--inline" id="dieta">
+            <label class="check"><input type="checkbox" name="restricoes_alimentares" value="Nenhuma" id="dietaNone"> Nenhuma</label>
+            <label class="check"><input type="checkbox" name="restricoes_alimentares" value="Vegetariano"> Vegetariano</label>
+            <label class="check"><input type="checkbox" name="restricoes_alimentares" value="Vegano"> Vegano</label>
+            <label class="check"><input type="checkbox" name="restricoes_alimentares" value="Sem glúten"> Sem glúten</label>
+            <label class="check"><input type="checkbox" name="restricoes_alimentares" value="Sem lactose"> Sem lactose</label>
+            <label class="check"><input type="checkbox" name="restricoes_alimentares" value="Outra"> Alergia ou outra</label>
+          </div>
+          <p class="err" id="dietaErr" hidden>Escolhe uma opção (ou "Nenhuma").</p>
+          <input name="restricoes_detalhe" type="text" aria-label="Qual alergia ou restrição" placeholder="Se escolheste alergia ou outra, diz-nos qual">
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend><span class="step">5</span>Mais alguma coisa?</legend>
+        <label class="check"><input type="checkbox" name="voluntario_antes" value="Sim"> Já fui voluntário no LAP50.</label>
+        <div class="field">
+          <label for="notas">Notas <span class="opt">(opcional)</span></label>
+          <textarea id="notas" name="notas" rows="3" placeholder="Quem queres ao teu lado, limitações, sugestões…"></textarea>
+        </div>
+      </fieldset>
+
+      <fieldset class="rgpd">
+        <legend><span class="step">6</span>Proteção de dados</legend>
+        <details>
+          <summary>Como tratamos os teus dados (lê antes de aceitar)</summary>
+          <div class="rgpd__txt">
+            <p><b>Responsável:</b> Rotary Club de Vila Nova de Famalicão, organizador do LAP50 Ultra Trail. Contacto: <a href="mailto:lap50trail@gmail.com">lap50trail@gmail.com</a>.</p>
+            <p><b>Para quê:</b> organizar a equipa de voluntários do LAP50 2027 (funções, horários, t-shirt e refeição), contactar-te sobre a prova e incluir-te no seguro de acidentes pessoais dos voluntários.</p>
+            <p><b>Que dados:</b> os deste formulário. O n.º do Cartão de Cidadão, o nome, a data de nascimento e o género são enviados apenas à seguradora. As restrições alimentares, que podem incluir informação de saúde (alergias), só são usadas para a tua refeição.</p>
+            <p><b>Base legal:</b> o teu consentimento, que podes retirar a qualquer momento, sem afetar o que foi feito antes.</p>
+            <p><b>Quem os recebe:</b> a equipa organizadora e a seguradora. O formulário é alojado pela Netlify, Inc., prestadora de serviços do site, que pode tratar dados fora da União Europeia com as garantias previstas no RGPD (cláusulas contratuais-tipo).</p>
+            <p><b>Durante quanto tempo:</b> até 6 meses após a prova (23/05/2027). Depois são apagados. Se aceitares ser contactado para edições futuras, guardamos só o nome, o email e o telemóvel até nos pedires para os apagar.</p>
+            <p><b>Os teus direitos:</b> acesso, retificação, apagamento, limitação, portabilidade e oposição, através de lap50trail@gmail.com. Podes reclamar junto da CNPD (cnpd.pt).</p>
+            <p><b>Imagem:</b> durante o evento são feitas fotografias e vídeos que podem ser publicados nas redes e no site do LAP50. Se não quiseres aparecer, avisa a organização no dia.</p>
+          </div>
+        </details>
+        <label class="check check--req"><input type="checkbox" name="consentimento_rgpd" value="Aceito" required> <span>Li a informação sobre proteção de dados e autorizo o tratamento dos meus dados, incluindo os de saúde que indiquei, para os fins descritos. <b>*</b></span></label>
+        <label class="check"><input type="checkbox" name="contacto_futuro" value="Sim"> <span>Aceito ser contactado para ser voluntário em edições futuras.</span></label>
+      </fieldset>
+
+      <p class="err err--form" id="formErr" role="alert" hidden>Faltam alguns campos obrigatórios. Estão assinalados a vermelho.</p>
+      <button class="btn btn--sun btn--lg btn--block" type="submit">Quero ser voluntário</button>
+      <p class="hint center">Os campos com * são obrigatórios. Respondemos por email ou telemóvel.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot foot--min">
+  <div class="wrap"><p>LAP50 Ultra Trail by Rotary Famalicão · <a href="mailto:lap50trail@gmail.com">lap50trail@gmail.com</a> · <a href="https://www.instagram.com/trail_lap50/">@trail_lap50</a></p></div>
+</footer>
+
+<script>
+(function(){
+  var f=document.querySelector('.vform'),dob=document.getElementById('nascimento'),minor=document.getElementById('minor'),minorChk=document.getElementById('minorChk');
+  var EVENT=new Date('2027-05-23');
+  function isMinor(){ if(!dob.value) return false; var b=new Date(dob.value),a=EVENT.getFullYear()-b.getFullYear(); var m=EVENT.getMonth()-b.getMonth(); if(m<0||(m===0&&EVENT.getDate()<b.getDate())) a--; return a<18; }
+  dob.addEventListener('change',function(){ var mi=isMinor(); minor.hidden=!mi; minorChk.required=mi; });
+  // "Nenhuma" exclui as outras restrições
+  var none=document.getElementById('dietaNone');
+  document.querySelectorAll('#dieta input').forEach(function(c){ c.addEventListener('change',function(){
+    if(c===none&&c.checked) document.querySelectorAll('#dieta input').forEach(function(o){ if(o!==none) o.checked=false; });
+    if(c!==none&&c.checked) none.checked=false; }); });
+  function groupOk(sel,err){ var ok=!!document.querySelector(sel+' input:checked'); document.getElementById(err).hidden=ok; return ok; }
+  f.addEventListener('submit',function(e){
+    var ok=f.checkValidity(); var g1=groupOk('#dispo','dispoErr'), g2=groupOk('#dieta','dietaErr');
+    f.querySelectorAll('input,select,textarea').forEach(function(el){ el.classList.toggle('bad',!el.checkValidity()); });
+    if(!ok||!g1||!g2){ e.preventDefault(); document.getElementById('formErr').hidden=false;
+      var first=f.querySelector('.bad')||document.querySelector('.err:not([hidden])'); if(first) first.scrollIntoView({behavior:'smooth',block:'center'}); }
+  });
+  f.querySelectorAll('input,select').forEach(function(el){ el.addEventListener('input',function(){ if(el.checkValidity()) el.classList.remove('bad'); }); });
+  document.querySelectorAll('#dispo input').forEach(function(c){ c.addEventListener('change',function(){ if(document.querySelector('#dispo input:checked')) document.getElementById('dispoErr').hidden=true; }); });
+  document.querySelectorAll('#dieta input').forEach(function(c){ c.addEventListener('change',function(){ if(document.querySelector('#dieta input:checked')) document.getElementById('dietaErr').hidden=true; }); });
+  var sizes=document.querySelector('.sizes');
+  sizes.querySelectorAll('input').forEach(function(r){ r.addEventListener('change',function(){ sizes.classList.remove('bad-group'); }); });
+  f.addEventListener('submit',function(){ sizes.classList.toggle('bad-group',!sizes.querySelector('input:checked')); },true);
+  f.addEventListener('change',function(){ if(f.checkValidity()&&document.querySelector('#dispo input:checked')&&document.querySelector('#dieta input:checked')) document.getElementById('formErr').hidden=true; });
+})();
+</script>
+</body>
+</html>
