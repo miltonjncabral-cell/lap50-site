@@ -7,7 +7,7 @@ Site estático (HTML/CSS/JS), publicado pelo Netlify a partir do ramo `main`.
 ## Estrutura
 - `index.html` — site completo (inscrições abertas desde 10/12/2026)
 - `voluntarios.html` / `voluntarios-obrigado.html` — inscrição de voluntários (Netlify Forms `voluntarios-2027`)
-- `css/`, `js/main.js` (configuração no topo: link Sinctime, regulamento, data de abertura), `img/`, `gpx/`
+- `css/`, `js/main.js` (configuração no topo: link Sinctime, regulamento, data de abertura), `img/`
 
 ## Ramos
 - `main` — o que está publicado em lap50.pt
