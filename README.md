@@ -5,8 +5,7 @@ Site do **LAP50 Ultra Trail by Rotary Famalicão** — domingo, 23 de maio de 20
 Site estático (HTML/CSS/JS), publicado pelo Netlify a partir do ramo `main`.
 
 ## Estrutura
-- `index.html` — página principal (até 10/12/2026: "Novidades em breve")
-- `site-completo.html` — site completo (escondido até 10/12; noindex)
+- `index.html` — site completo (inscrições abertas desde 10/12/2026)
 - `voluntarios.html` / `voluntarios-obrigado.html` — inscrição de voluntários (Netlify Forms `voluntarios-2027`)
 - `css/`, `js/main.js` (configuração no topo: link Sinctime, regulamento, data de abertura), `img/`, `gpx/`
 
